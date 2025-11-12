@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode builds
+build/
+DerivedData/
+
+# Xcode user settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Debug symbols
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager workspace data
+.swiftpm/
+Packages/
+
+# Project docs and scripts (per user request)
+AGENTS.md
+CLAUDE.md
+Memory.md
+docs/
+*.sh
+*.py

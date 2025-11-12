@@ -11,7 +11,8 @@ import SwiftUI
 struct FeiQiuMacApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UserListView()
         }
+        .defaultSize(width: 900, height: 600)
     }
 }
